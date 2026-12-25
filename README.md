@@ -29,6 +29,10 @@
 > GitHub上的二进制Apk测试文件下载<br>
 > https://github.com/SummerRainCity/Unity3D-DrivingTestSimulation/releases/tag/ApkFile
 
+### 【关于EXE文件 / About the EXE file】
+> [中文] GitHub Releases 中只发布了 Android 的 APK 文件（DrivSim_v1.6_IP.apk），本项目从未编译、发布过 EXE 可执行文件。如果需要 EXE，请用本项目所用的 Unity 2019.4.13f1c1 打开工程，在 Build Settings 中选择 PC, Mac & Linux Standalone 自行构建（维护者已在 issue #2 的回复中说明）。<br>
+> [English] The GitHub release contains only the Android APK (`DrivSim_v1.6_IP.apk`); this project has never been compiled into a Windows .exe. If you need an EXE, open the project in Unity 2019.4.13f1c1 (the version it was made with) and build it yourself via Build Settings → PC, Mac & Linux Standalone, as the maintainer explained in issue #2.
+
 ### 【更新信息】
 1. 更新时间-2021-1-17
    - 解决了方向盘不同机型转动轴心偏离
